@@ -1,0 +1,7 @@
+C:\Users\Admin\Desktop\Програмиране\vreme-sortirovki-19.03\vreme-sortirovki-19.03\bin\Debug\vreme-sortirovki-19.03.exe.config
+C:\Users\Admin\Desktop\Програмиране\vreme-sortirovki-19.03\vreme-sortirovki-19.03\bin\Debug\vreme-sortirovki-19.03.exe
+C:\Users\Admin\Desktop\Програмиране\vreme-sortirovki-19.03\vreme-sortirovki-19.03\bin\Debug\vreme-sortirovki-19.03.pdb
+C:\Users\Admin\Desktop\Програмиране\vreme-sortirovki-19.03\vreme-sortirovki-19.03\obj\Debug\vreme-sortirovki-19.03.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\Програмиране\vreme-sortirovki-19.03\vreme-sortirovki-19.03\obj\Debug\vreme-sortirovki-19.03.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Програмиране\vreme-sortirovki-19.03\vreme-sortirovki-19.03\obj\Debug\vreme-sortirovki-19.03.exe
+C:\Users\Admin\Desktop\Програмиране\vreme-sortirovki-19.03\vreme-sortirovki-19.03\obj\Debug\vreme-sortirovki-19.03.pdb
